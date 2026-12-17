@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mikulásposta Északi-sarki Postaszolgálat</title>
+    <link rel="stylesheet" href="stilus.css">
+</head>
+<body>
+
+    <div class="kontener">
+        <header id="teteje">
+            <p class="felso-cim">ÉSZAKI-SARKI POSTASZOLGÁLAT</p>
+            <h1>Mikulásposta</h1>
+            <p class="bevezeto">Egy boríték érkezett a Mikuláshoz. Kövesd végig a kívánság útját a válogatóasztaltól a szánig!</p>
+        </header>
+
+        <nav class="menu">
+            <a href="#levelvalogato">Levélválogató</a>
+            <a href="#ajandekcsomagolo">Ajándékcsomagoló</a>
+            <a href="#szanrakodo">Szánrakodó</a>
+        </nav>
+
+        <main>
+            <article class="kartya" id="levelvalogato">
+                <div class="kep-doboz">
+                    <img src="assets/levelek.jpg" alt="Mikulás leveleket válogat az asztalnál">
+                </div>
+                <div class="tartalom-doboz">
+                    <h2>Levélválogató</h2>
+                    <p class="leiras">A Mikulás feltöri a <strong>piros pecsétet</strong>. A manók <em>utcánként</em> rendezik sorba a leveleket.</p>
+                    <p class="feladatkor">Feladatkör: <span class="cimke">Válogatás</span></p>
+                    <a href="levelvalogato.html" class="gomb">Tovább a szócikkhez</a>
+                </div>
+            </article>
+
+            <article class="kartya" id="ajandekcsomagolo">
+                <div class="kep-doboz">
+                    <img src="assets/csomag.jpg" alt="Manó kezek ajándékot csomagolnak piros szalaggal">
+                </div>
+                <div class="tartalom-doboz">
+                    <h2>Ajándékcsomagoló</h2>
+                    <p class="leiras">A manók <strong>piros szalagot</strong> kötnek a dobozra. A névcímkét csak <em>ezután csúsztatják a masni alá</em>.</p>
+                    <p class="feladatkor">Feladatkör: <span class="cimke">Csomagolás</span></p>
+                    <a href="ajandekcsomagolo.html" class="gomb">Tovább a szócikkhez</a>
+                </div>
+            </article>
+
+            <article class="kartya" id="szanrakodo">
+                <div class="kep-doboz">
+                    <img src="assets/szan.jpg" alt="Megrakott piros szán rénszarvassal a faház előtt">
+                </div>
+                <div class="tartalom-doboz">
+                    <h2>Szánrakodó</h2>
+                    <p class="leiras">A rakodók <strong>névsor alapján</strong> töltik meg a zsákokat. A legelső megálló csomagja kerül <em>legfelülre</em>.</p>
+                    <p class="feladatkor">Feladatkör: <span class="cimke">Kézbesítés</span></p>
+                    <a href="szanrakodo.html" class="gomb">Tovább a szócikkhez</a>
+                </div>
+            </article>
+        </main>
+
+        <section class="uzenet-doboz">
+            <h2>Üzenet a postáról</h2>
+            <p><span class="kiemeles">Kérjük</span>, a borítékra írd rá a feladó nevét is!</p>
+            <p>A szócikkekhez az <code>&lt;a&gt;</code> elem vezet. A célcímet a <code>href</code> attribútum tárolja.</p>
+            <address class="elerhetoseg">
+                <a href="mailto:posta@example.com">posta@example.com</a><br>
+                Északi-sarki postahivatal
+            </address>
+        </section>
+
+        <footer>
+            <p>Készítette: a Mikulás postásai &middot; <a href="#teteje">Vissza a posta bejáratához</a></p>
+        </footer>
+    </div>
+
+</body>
+</html>
